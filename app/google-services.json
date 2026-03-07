@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "135720357627",
+    "project_id": "agromind707",
+    "storage_bucket": "agromind707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135720357627:android:1c754ba50aef5de8156a5e",
+        "android_client_info": {
+          "package_name": "seyran.meliqyan.agromind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoCqnPXUGh1GXI6XXGfXI6QlwwSLVKSWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
