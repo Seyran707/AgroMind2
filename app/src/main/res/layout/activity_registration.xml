@@ -1,0 +1,58 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#E8F5E9">
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="15dp"
+        android:background="#FFFFFF"
+        android:textColor="#000000"
+        android:textColorHint="#757575"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="15dp"
+        android:background="#FFFFFF"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:drawableEnd="@android:drawable/ic_menu_view"
+        android:drawableTint="#388E3C"/>
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        android:hint="Confirm Password"
+        android:inputType="textPassword"
+        android:padding="15dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:background="#FFFFFF"
+        android:drawableEnd="@android:drawable/ic_menu_view"
+        android:drawableTint="#388E3C"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="20dp"
+        android:text="REGISTER"
+        android:backgroundTint="#43A047"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+</LinearLayout>

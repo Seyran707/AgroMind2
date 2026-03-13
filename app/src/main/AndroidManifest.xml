@@ -12,8 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AgroMind">
         <activity
-            android:name=".SplashActivity"
+            android:name=".ForgotPasswordActivity"
             android:exported="false" />
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="false" /> <!-- Firebase Messaging Service -->
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service> <!-- Activities -->
         <activity
             android:name=".PlantAnalysisActivity"
             android:exported="false" />
